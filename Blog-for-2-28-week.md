@@ -1,0 +1,1 @@
+On Wednesday this week we met to work on getting our repository set up, and making sure that everyone could get the dev environment set up locally. We were all able to do this successfully and could see the local host default page.
