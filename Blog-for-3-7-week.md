@@ -1,0 +1,1 @@
+This week was Spring Break, so our group did not meet and did not do too much work. I did spend a little bit of time looking at how we can set up Jest tests and plan on integrating it into our repository setup very soon after break.
