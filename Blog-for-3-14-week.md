@@ -1,1 +1,1 @@
-l
+This week we met to regroup after spring break, and prepare for the interim report presentation. We got the presentation together, using much of what we already had made from the initial project presentation. When we met, we also discussed each of our progress. We are slightly behind schedule but aren't too far behind. We are going to work on getting the database schema set up, as well as documenting how testing will work. My job is the testing side of this, and I'm working on a document that will show how to write tests, how also how to run tests for different files.
